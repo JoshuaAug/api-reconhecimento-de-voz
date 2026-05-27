@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dio.budgeting.OpenAiChatClientIT" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-05-24T20:56:15.783Z" hostname="JÃO" time="10.792">
+  <properties/>
+  <testcase name="should_executeSum_when_prompted()" classname="dio.budgeting.OpenAiChatClientIT" time="8.071"/>
+  <system-out><![CDATA[17:56:15.981 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [dio.budgeting.OpenAiChatClientIT]: OpenAiChatClientIT does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+17:56:16.118 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration dio.budgeting.BudgetingApplication for test class dio.budgeting.OpenAiChatClientIT
+17:56:16.228 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [dio.budgeting.OpenAiChatClientIT]: OpenAiChatClientIT does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+17:56:16.229 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration dio.budgeting.BudgetingApplication for test class dio.budgeting.OpenAiChatClientIT
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.6)
+
+2026-05-24T17:56:16.566-03:00  INFO 62224 --- [budgeting] [    Test worker] dio.budgeting.OpenAiChatClientIT         : Starting OpenAiChatClientIT using Java 26 with PID 62224 (started by joaop in C:\Users\joaop\Downloads\Estudos\dio\chatVoice\budgeting)
+2026-05-24T17:56:16.568-03:00  INFO 62224 --- [budgeting] [    Test worker] dio.budgeting.OpenAiChatClientIT         : No active profile set, falling back to 1 default profile: "default"
+2026-05-24T17:56:18.482-03:00  INFO 62224 --- [budgeting] [    Test worker] dio.budgeting.OpenAiChatClientIT         : Started OpenAiChatClientIT in 2.19 seconds (process running for 3.989)
+10 + 20 = 30  
+30 − 30 = 0
+
+Resultado: 0.
+]]></system-out>
+  <system-err><![CDATA[Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (C:\Users\joaop\.gradle\caches\modules-2\files-2.1\net.bytebuddy\byte-buddy-agent\1.17.8\f09415827a71be7ed621c7bd02550678f28bc81c\byte-buddy-agent-1.17.8.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>
